@@ -1,0 +1,235 @@
+/* Estilos generales */
+@font-face {
+  font-family: 'Fredoka';
+  src: url('fonts/Fredoka-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+    margin: 0;
+    font-family: 'Fredoka', sans-serif;
+    background-color: #fff; /* fondo de la página */
+}
+
+/* Barra superior con logo */
+.header {
+    background-color: #efa1ec; /* mismo color que tu logo */
+    text-align: center;
+    padding: 20px 0;
+}
+
+.header img {
+    height: 150px; /* ajusta según tu logo */
+}
+
+/* Menú horizontal */
+.menu {
+    background-color: #f5b8ed; /* un tono más claro para diferenciar */
+    overflow: hidden;
+}
+
+.menu a {
+    float: left;
+    display: block;
+    color: #000;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    background-color: #f0a1e0; /* efecto hover */
+}
+
+/* Carrusel */
+
+
+
+/* Descripción */
+.descripcion {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Barra inferior */
+.footer {
+    background-color: #efa1ec; /* mismo color que la barra superior */
+    color: #000;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.footer p, .footer a {
+    margin: 5px 0;
+    text-decoration: none;
+    color: #000;
+}
+   
+.gallery-container {
+      max-width: 1000px;
+      margin: 50px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 0 20px;
+}
+
+.gallery-container img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+}
+
+.gallery-container img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+footer {
+      background-color: #f3a8d1;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 50px;
+      font-size: 14px;
+}
+
+    /* Modal para ampliar imagen */
+.modal {
+      display: none;
+      position: fixed;
+      z-index: 10;
+      padding-top: 100px;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgba(0,0,0,0.8);
+}
+
+.modal-content {
+      margin: auto;
+      display: block;
+      max-width: 80%;
+      border-radius: 10px;
+}
+
+.close {
+      position: absolute;
+      top: 40px;
+      right: 60px;
+      color: white;
+      font-size: 40px;
+      font-weight: bold;
+      cursor: pointer; 
+}
+
+.servicios-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+}
+
+.servicio-card {
+    background-color: #fff0f5;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    width: 500px; /* más ancho */
+    height: 600px;
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.servicio-card img {
+    width: 100%;      /* ocupa todo el ancho */
+    height: 62%;    /* más alto */
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.servicio-card h2 {
+    margin: 15px 0 10px 0;
+    color: #800040;
+    font-size: 1.5em;
+}
+
+.servicio-card p {
+    font-size: 0.95em;
+    line-height: 1.5;
+    color: #333;
+    text-align: justify;
+}
+
+.servicio-card strong {
+    color: #800040;
+}
+
+.servicio-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+/* Descripción general en recuadro rosita con sombras */
+.descripcion-card {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px 30px;
+    background-color: #ffe6f0; /* rosita suave */
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #333;
+    text-align: center;
+}
+
+/* Carrusel */
+.carousel {
+    max-width: 900px;
+    height: 600px;
+    margin: 20px auto;
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.carousel-item {
+    position: relative;
+}
+
+.carousel-image {
+    width: 100%;
+    display: none;
+    object-fit: cover;
+    height: 600px;
+}
+
+/* Recuadro con nombre de sección */
+.carousel-caption {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #fff0f5; /* rosita suave */
+    padding: 8px 15px;
+    border-radius: 12px;
+    font-weight: bold;
+    color: #800040;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Carrusel automático */
+.carousel-image:first-child {
+    display: block;
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Florencia Hotel</title>
+    <!-- Enlazamos el archivo CSS externo -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- Barra superior con logo -->
+    <div class="header">
+        <img src="hotel.jpg" alt="Logo Hotel">
+    </div>
+
+    <!-- Menú horizontal -->
+    <div class="menu">
+        <a href="hotel.html">Inicio</a>
+        <a href="habitaciones.html">Habitaciones</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="galeria.html">Galería</a>
+    </div>
+
+    <!-- Carrusel -->
+    <div class="carousel">
+        <img class="carousel-image" src="imagenh1.png" alt="Imagen Hotel 1" data-caption="🏨 Lobby Principal">
+        <img class="carousel-image" src="imagenh2.png" alt="Imagen Hotel 2" data-caption="🌸 Piscina y Jardines">
+        <img class="carousel-image" src="imagenh3.png" alt="Imagen Hotel 3" data-caption="🛏 Habitaciones">
+
+        <div class="carousel-caption"></div>
+    </div>
+
+
+    <!-- Descripción general -->
+    <div class="descripcion-card">
+        <p>✨ Bienvenido a Florencia Hotel, un lugar donde la elegancia y la tranquilidad se combinan para ofrecerte una
+            experiencia inolvidable.
+            🌸 Disfruta de nuestras instalaciones modernas, servicio de calidad y un ambiente acogedor para toda la
+            familia.
+            🌿 En Florencia Hotel disfruta de las espectaculares vistas de nuestros jardines y espacios verdes.</p>
+    </div>
+
+    <!-- Barra inferior -->
+    <div class="footer">
+        <p>Teléfono: +52 968 456 7890</p>
+        <p>Dirección: Calle central, Cintalapa, Chiapas</p>
+        <p>
+            Síguenos:
+            <a href="#">Facebook</a> |
+            <a href="#">Instagram</a> |
+            <a href="#">Twitter</a>
+        </p>
+    </div>
+
+    <script>
+        let index = 0;
+        const images = document.getElementsByClassName('carousel-image');
+        const caption = document.querySelector('.carousel-caption');
+
+        function showCarousel() {
+            for (let i = 0; i < images.length; i++) {
+                images[i].style.display = 'none';
+            }
+            index++;
+            if (index > images.length) { index = 1; }
+            images[index - 1].style.display = 'block';
+
+            // Actualiza el texto del caption según la imagen visible
+            caption.textContent = images[index - 1].dataset.caption;
+
+            setTimeout(showCarousel, 3000); // cambia cada 3 segundos
+        }
+
+        // Inicializamos
+        showCarousel();
+
+    </script>
+
+</body>
+
+</html>

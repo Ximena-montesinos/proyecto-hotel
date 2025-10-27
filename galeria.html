@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+      header {
+      background-color: #efa1ec;
+      color: white;
+      text-align: center;
+      padding: 30px 0;
+      font-size: 28px;
+      letter-spacing: 2px;
+    }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="hotel.jpg" alt="Logo Hotel">
+    </div>
+
+    <!-- Menú horizontal -->
+    <div class="menu">
+        <a href="hotel.html">Inicio</a>
+        <a href="habitaciones.html">Habitaciones</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="galeria.html">Galería</a>
+    </div>
+
+    <header>Galería - Hotel Florencia</header>
+
+<section class="gallery-container">
+  <img src="/img/habitacionprincipal.png" alt="Habitación principal">
+  <img src="/img/recepcion.png" alt="Recepción del hotel">
+  <img src="/img/piscina.png" alt="Alberca con vista panorámica">
+  <img src="/img/restaurante.png" alt="Restaurante del hotel">
+  <img src="/img/granjardin.png" alt="Jardines exteriores">
+  <img src="/img/terraza.png" alt="Terraza con vista al atardecer">
+</section>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="modal-img">
+</div>
+
+<footer>
+  &copy; 2025 Hotel Florencia | Cintalapa, Chiapas | Tel. +52 968 456 7890
+</footer>
+
+<script>
+  // Abrir imagen en grande
+  const modal = document.getElementById('modal');
+  const modalImg = document.getElementById('modal-img');
+  const close = document.getElementsByClassName('close')[0];
+  const images = document.querySelectorAll('.gallery-container img');
+
+  images.forEach(img => {
+    img.addEventListener('click', () => {
+      modal.style.display = "block";
+      modalImg.src = img.src;
+    });
+  });
+
+  close.onclick = () => {
+    modal.style.display = "none";
+  }
+</script>
+
+
+
+
+
+    <div class="footer">
+        <p>Angelique Ruiz Zarate</p>
+       
+    </div>
+</body>
+</html>

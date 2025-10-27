@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habitaciones</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <div class="header">
+        <img src="hotel.jpg" alt="Logo Hotel">
+    </div>
+
+    <!-- Menú horizontal -->
+    <div class="menu">
+        <a href="hotel.html">Inicio</a>
+        <a href="habitaciones.html">Habitaciones</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="galeria.html">Galería</a>
+    </div>
+
+    
+   <section id="habitaciones" style="text-align:center; padding: 60px 20px; background-color:#fffafc;">
+    <div style="max-width:800px; margin: 40px auto; padding:30px; background-color:#fff0f5; border-radius:20px; box-shadow:0 8px 20px rgba(0,0,0,0.15); text-align:center;">
+    <h2 style="color:#efa1ec; font-size:2.4em; margin-bottom:20px;"><strong>Nuestras Habitaciones</strong></h2>
+    <p style="font-size:1.1em; line-height:1.7; color:#333; text-align:justify;">
+        Descubre nuestras habitaciones diseñadas para brindarte comodidad, elegancia y una experiencia inolvidable durante tu estancia en Hotel Florencia. Cada opción está cuidadosamente equipada para ofrecerte el máximo confort, combinando diseño moderno, funcionalidad y detalles que hacen que tu estancia sea única. 
+    </p>
+</div>
+
+
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:35px;">
+        <!-- Habitación Estándar -->
+        <div style="width:320px; border-radius:15px; overflow:hidden; box-shadow:0 6px 15px rgba(0,0,0,0.15); transition: transform 0.3s, box-shadow 0.3s;">
+            <img src="/img/habitacion1.png" alt="Habitación Estándar" style="width:100%; height:220px; object-fit:cover;">
+            <div style="padding:20px; text-align:left;">
+                <h3 style="color:#efa1ec; margin-bottom:10px;">Habitación Estándar</h3>
+                <p style="margin-bottom:10px;">Ideal para una estancia cómoda y práctica. Cuenta con cama matrimonial, aire acondicionado, Wi-Fi gratuito y mobiliario moderno para tu confort.</p>
+                <p style="font-weight:bold; color:#efa1ec;">$1,200 MXN / noche</p>
+            </div>
+        </div>
+
+        <!-- Habitación Deluxe -->
+        <div style="width:320px; border-radius:15px; overflow:hidden; box-shadow:0 6px 15px rgba(0,0,0,0.15); transition: transform 0.3s, box-shadow 0.3s;">
+            <img src="/img/habitacion2.png" alt="Habitación Deluxe" style="width:100%; height:220px; object-fit:cover;">
+            <div style="padding:20px; text-align:left;">
+                <h3 style="color:#efa1ec; margin-bottom:10px;">Habitación Deluxe</h3>
+                <p style="margin-bottom:10px;">Espaciosa y elegante, con balcón privado, vista al jardín, cama king size, escritorio de trabajo y servicio de habitación incluido.</p>
+                <p style="font-weight:bold; color:#efa1ec;">$1,800 MXN / noche</p>
+            </div>
+        </div>
+
+        <!-- Suite Premium -->
+        <div style="width:320px; border-radius:15px; overflow:hidden; box-shadow:0 6px 15px rgba(0,0,0,0.15); transition: transform 0.3s, box-shadow 0.3s;">
+            <img src="/img/habitacion3.png" alt="Suite Premium" style="width:100%; height:220px; object-fit:cover;">
+            <div style="padding:20px; text-align:left;">
+                <h3 style="color:#efa1ec; margin-bottom:10px;">Suite Premium</h3>
+                <p style="margin-bottom:10px;">Perfecta para una experiencia exclusiva. Incluye sala privada, jacuzzi, minibar, balcón con vista panorámica y desayuno gourmet incluido.</p>
+                <p style="font-weight:bold; color:#efa1ec;">$2,500 MXN / noche</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    // Efecto hover para todas las tarjetas
+    const cards = document.querySelectorAll('#habitaciones div[style*="box-shadow"]');
+    cards.forEach(card => {
+        card.addEventListener('mouseover', () => {
+            card.style.transform = 'translateY(-8px)';
+            card.style.boxShadow = '0 12px 30px rgba(0,0,0,0.25)';
+        });
+        card.addEventListener('mouseout', () => {
+            card.style.transform = 'translateY(0)';
+            card.style.boxShadow = '0 6px 15px rgba(0,0,0,0.15)';
+        });
+    });
+</script>
+
+    <div class="footer">
+        <p>Fatima Naomi Lara Escobar</p>
+       
+    </div>
+
+
+</body>
+
+</html>
